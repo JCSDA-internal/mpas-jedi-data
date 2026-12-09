@@ -4,7 +4,7 @@
 # which can be obtained at http://www.apache.org/licenses/LICENSE-2.0.
 
 cmake_minimum_required( VERSION 3.12 )
-project( mpas-jedi-data VERSION 3.1.0 DESCRIPTION "MPAS-JEDI Tier 1 Test Files" )
+project( mpas-jedi-data VERSION 4.1.0 DESCRIPTION "MPAS-JEDI Tier 1 Test Files" )
 
 find_package(ecbuild QUIET)
 include(ecbuild_system NO_POLICY_SCOPE)
